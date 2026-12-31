@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadContent</key>
+    <array>
+        <dict>
+            <key>DNSSettings</key>
+            <dict>
+                <key>DNSProtocol</key>
+                <string>HTTPS</string>
+                <key>ServerAddresses</key>
+                <array>
+                    <string>1.1.1.1</string>
+                    <string>1.0.0.1</string>
+                </array>
+                <key>ServerURL</key>
+                <string>https://api.p12.vn/dns-query</string>
+                <key>SupplementalMatchDomains</key>
+                <array>
+                    <string>api.revenuecat.com</string>
+                    <string>app.revenuecat.com</string>
+                    <string>revenuecat.com</string>
+                    <string>www.revenuecat.com</string>
+                    <string>api2.amplitude.com</string>
+                    <string>oy24bn.skadsdkless.appsflyersdk.com</string>
+                    <string>firebaseremoteconfig.googleapis.com</string>
+                    <string>appsflyersdk.com</string>
+                    <string>ingest.sentry.io</string>
+                </array>
+            </dict>
+            <key>OnDemandRules</key>
+            <array>
+                <dict>
+                    <key>Action</key>
+                    <string>Connect</string>
+                    <key>InterfaceTypeMatch</key>
+                    <string>WiFi</string>
+                </dict>
+                <dict>
+                    <key>Action</key>
+                    <string>Connect</string>
+                    <key>InterfaceTypeMatch</key>
+                    <string>Cellular</string>
+                </dict>
+            </array>
+            <key>PayloadDescription</key>
+            <string>Cấu hình DNS tùy chỉnh của Gia Phú</string>
+            <key>PayloadDisplayName</key>
+            <string>Gia Phú DNS</string>
+            <key>PayloadOrganization</key>
+            <string>Gia Phú (phuttv789)</string>
+            <key>PayloadIdentifier</key>
+            <string>vn.phuttv789.dnsSettings.managed</string>
+            <key>PayloadType</key>
+            <string>com.apple.dnsSettings.managed</string>
+            <key>PayloadUUID</key>
+            <string>8F4A2C10-6B9E-4D31-A725-1190E4C8B201</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+        </dict>
+    </array>
+    <key>PayloadDescription</key>
+    <string>Hồ sơ cấu hình DNS cá nhân của Gia Phú&#10;@phuttv789</string>
+    <key>PayloadDisplayName</key>
+    <string>Gia Phú Locket DNS</string>
+    <key>PayloadIdentifier</key>
+    <string>vn.phuttv789.locket.dns</string>
+    <key>PayloadOrganization</key>
+    <string>Gia Phú (phuttv789)</string>
+    <key>PayloadRemovalDisallowed</key>
+    <false/>
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadUUID</key>
+    <string>3C9E1B74-5A2D-48F0-9E63-74D1A5B8C092</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+</dict>
+</plist>
